@@ -1,9 +1,9 @@
 ### Hello, I'm Reeb T. Lucas
 
 ### 👨🏻‍💻 About Me
-- 🔭 Working at BD as a DevOps Engineering Intern
-- 🎓 Studying Software Engineering and Applied Mathematics at Oregon Institute of Technology
-- 🌱 Learning Terraform, Go, and Russian
+- 🔭 Working at Waters as a DevOps Engineer/Scrum Master
+- 🌱 Studying Scrum and AWS Certs
+- ⚡ Fun fact: I am learning to race in a sim
 
 ### 🛠 Some Languages and Tools I Use
 <p align="left">
